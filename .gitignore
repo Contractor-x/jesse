@@ -102,7 +102,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -135,7 +134,6 @@ dmypy.json
 cython_debug/
 
 # IDE
-/.vscode
 /.idea
 
 .DS_Store
@@ -146,3 +144,5 @@ cython_debug/
 testing-*.py
 /storage/full-reports/*.html
 /storage/logs/*
+config.bat
+node_modules
